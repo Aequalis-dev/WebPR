@@ -3,9 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>exemple</title>
+  <title>Welcome</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    main {
+      max-width: 540px;
+      background: #1e293b;
+      padding: 2.5rem;
+      border-radius: 16px;
+      border: 1px solid #334155;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.75rem; }
+    p { color: #94a3b8; line-height: 1.6; margin-bottom: 1.5rem; }
+    .badge {
+      display: inline-block;
+      background: #0284c7;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+    }
+  </style>
 </head>
 <body>
-
+  <main>
+    <h1>It works.</h1>
+    <p>This site is live on Cloudflare Pages. Replace this file whenever you're ready to build out your project.</p>
+    <span class="badge">Live on pages.dev</span>
+  </main>
 </body>
 </html>
