@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Malevolent Washians</title>
+<meta name="claude:search" content="A Roblox DevForum-style community site for Malevolent Washians. Members share code snippets with banners and copy buttons, post forum topics with likes and replies, and keep profiles with a linked Roblox account. Includes login (username or Discord), moderation tools, an admin panel and an editable logo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f5f7;--pn:#fff;--ln:#e1e4e8;--ink:#1f2328;--mu:#656d76;--ac:#0b5fd4;--hd:#fff;--cd:#f6f8fa;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171b;--pn:#1c2026;--ln:#2c323a;--ink:#e4e7eb;--mu:#8b949e;--ac:#5aa2ff;--hd:#1c2026;--cd:#12151a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171b;--pn:#1c2026;--ln:#2c323a;--ink:#e4e7eb;--mu:#8b949e;--ac:#5aa2ff;--hd:#1c2026;--cd:#12151a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Builder Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
+.bar{background:var(--hd);border-bottom:1px solid var(--ln)}
+.bi{max-width:1100px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{color:var(--ink);font-weight:700;font-size:19px;display:flex;align-items:center}.logo img{max-height:38px;max-width:220px}.logo:hover{text-decoration:none}
+.lk{color:var(--ink);padding:6px 8px;border-radius:6px}.lk:hover{background:var(--cd);text-decoration:none}
+.sp{flex:1}
+#wrap{max-width:1100px;margin:0 auto;padding:18px 14px 30px}
+.btn,button,summary.btn{background:var(--pn);color:var(--ink);border:1px solid var(--ln);padding:6px 12px;font:inherit;border-radius:6px;cursor:pointer;display:inline-block;list-style:none}
+.btn:hover,button:hover{border-color:var(--ac);text-decoration:none}
+.pri{background:#1f6feb;border-color:#1f6feb;color:#fff}.pri:hover{color:#fff;filter:brightness(1.1)}
+.dc{background:#5865f2;border-color:#5865f2;color:#fff;font-weight:700;padding:9px 16px}
+input,textarea,select{background:var(--cd);color:var(--ink);border:1px solid var(--ln);border-radius:6px;font:inherit;padding:7px 10px;width:100%;max-width:100%}
+textarea{min-height:110px;font-family:Consolas,Menlo,monospace;font-size:14px}
+label{display:block;margin:12px 0 4px;font-weight:600}
+:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+#gs{width:210px;border-radius:20px}
+h1{font-size:24px;margin:0 0 8px}h2{font-size:18px;margin:0 0 8px}h3.hd{font-size:15px;margin:22px 0 8px;color:var(--mu);font-weight:600}
+.box{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:14px 16px;margin-bottom:14px}
+.mu,.small{color:var(--mu);font-size:13px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cats a{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;color:var(--ink);display:block}
+.cats a:hover{border-color:var(--ac);text-decoration:none}
+.cat{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mu)}.cat i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.tl{width:100%;border-collapse:collapse;background:var(--pn);border:1px solid var(--ln);border-radius:10px;overflow:hidden}
+.tl th{text-align:left;font-size:13px;color:var(--mu);font-weight:600;padding:8px 12px;border-bottom:1px solid var(--ln)}
+.tl td{padding:10px 12px;border-bottom:1px solid var(--ln);vertical-align:top}.tl tr:last-child td{border-bottom:0}
+.tl .n{text-align:center;width:80px;color:var(--mu)}.tt{font-weight:600;font-size:16px;color:var(--ink)}.tt:hover{color:var(--ac)}
+.tw{overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:10px;overflow:hidden;color:var(--ink);display:block}.card:hover{border-color:var(--ac);text-decoration:none}
+.card img,.card .phd{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--cd)}
+.card .phd{display:flex;align-items:center;justify-content:center;color:var(--mu);font-weight:700}
+.card .m{padding:10px 12px}.card b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:700;flex:none}
+.p{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.p.flash{background:var(--cd)}
+.pt{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}.pt b{color:var(--ink)}
+.bd{margin:6px 0;overflow-wrap:anywhere}.gt{color:#2da44e}
+.ax{display:flex;gap:16px;font-size:14px}.ax a{color:var(--mu)}.ax a.on{color:#e5484d}.ax a:hover{color:var(--ac)}
+.pill{font-size:11px;font-weight:700;padding:1px 7px;border-radius:10px;color:#fff}.pill.admin{background:#d1242f}.pill.mod{background:#8250df}
+.rb{font-size:12px;border:1px solid var(--ln);border-radius:10px;padding:0 8px;color:var(--mu)}
+.cb{border:1px solid var(--ln);border-radius:8px;overflow:hidden;margin:10px 0;background:var(--cd)}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-bottom:1px solid var(--ln);color:var(--mu);font-size:13px}
+pre{margin:0;padding:12px;overflow-x:auto;font:13px/1.5 Consolas,Menlo,monospace}
+.ban{width:100%;aspect-ratio:21/5;object-fit:cover;display:block;background:var(--ln);border-radius:10px}
+.pf{display:flex;gap:14px;align-items:flex-end;margin:-30px 16px 8px}.pf .av{border:3px solid var(--bg)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.tabs a{padding:5px 12px;border-radius:16px;border:1px solid var(--ln);color:var(--ink)}.tabs a.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+.row{padding:8px 0;border-bottom:1px solid var(--ln)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#1f6feb;color:#fff;padding:8px 14px;border-radius:8px;display:none;z-index:20}
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:30;padding:12px}
+#ov .box{max-width:380px;width:100%;margin:0}
+@media (max-width:640px){.tl .n.hm{display:none}#gs{width:100%;order:9}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+<div id="top"></div><div id="wrap"><div id="app"></div><p class="small" style="text-align:center;margin-top:30px">Code shared here is used at your own risk. Report anything harmful and the mods will review it.</p></div>
+<div id="toast"></div><div id="ov"><div class="box" id="ovb"></div></div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="mw_hub_v2",OLD="mw_hub_v1",BOARDS=[["gen","General","#3d8bfd"],["snip","Snippet talk","#2fb26a"],["help","Help and requests","#e8943a"]],LANGS=["Luau","Lua","JavaScript","TypeScript","Python","C#","C++","Rust","HTML/CSS","Other"];
+let S,pend="",Q="";
+function load(){try{S=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem(OLD))}catch(e){S=null}
+ if(!S)S={cfg:{name:"Malevolent Washians",tag:"Code snippets, tools and talk from the community.",logo:"",client:"",api:""},users:[],snips:[],threads:[],reports:[],me:null,n:1}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast("Storage is full. Use a smaller image.")}}
+const U=n=>S.users.find(u=>u.name===n),me=()=>S.me?U(S.me):null,isMod=()=>{const u=me();return !!u&&(u.role==="admin"||u.role==="mod")};
+const v=id=>($("#"+id)||{value:""}).value.trim(),clean=s=>s.replace(/[^a-zA-Z0-9]/g,"").slice(0,20),dt=t=>new Date(t).toLocaleString(),fin=s=>s.split(":").map(Number);
+const ago=t=>{const m=(Date.now()-t)/6e4|0;return m<1?"now":m<60?m+"m":m<1440?(m/60|0)+"h":(m/1440|0)+"d"};
+const hue=n=>[...n].reduce((a,c)=>a+c.charCodeAt(0)*7,0)%360;
+const av=(n,s)=>`<span class="av" style="width:${s}px;height:${s}px;font-size:${s*.45|0}px;background:hsl(${hue(n)},45%,42%)">${esc(n[0].toUpperCase())}</span>`;
+const bd=b=>BOARDS.find(x=>x[0]===b)||BOARDS[0],cat=b=>{const x=bd(b);return `<span class="cat"><i style="background:${x[2]}"></i>${x[1]}</span>`};
+const role=n=>{const u=U(n);return u&&u.role!=="user"?`<span class="pill ${u.role}">${u.role==="admin"?"Admin":"Mod"}</span>`:""};
+const rl=r=>r.id?`https://www.roblox.com/users/${r.id}/profile`:`https://www.roblox.com/search/users?keyword=${encodeURIComponent(r.name)}`;
+const rb=u=>u&&u.rbx?`<a class="rb" href="${rl(u.rbx)}" target="_blank" rel="noopener noreferrer">Roblox: ${esc(u.rbx.name||"ID "+u.rbx.id)}</a>`:"";
+function rbx(s){s=s.trim();if(!s)return null;const m=s.match(/roblox\.com\/users\/(\d+)/i);if(m)return{id:m[1],name:""};if(/^\d{3,}$/.test(s))return{id:s,name:""};const n=s.replace(/[^A-Za-z0-9_]/g,"").slice(0,20);return n?{id:"",name:n}:null}
+function toast(m){const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(toast.k);toast.k=setTimeout(()=>t.style.display="none",2600)}
+function modal(h){$("#ovb").innerHTML=h;$("#ov").style.display="flex"}function closeM(){$("#ov").style.display="none"}
+function ask(msg,fn){modal(`<p>${esc(msg)}</p><button class="pri" data-a="yes">Confirm</button> <button data-a="no">Cancel</button>`);ask.f=fn}
+async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("mw:"+s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+function img(file,w,h,cb){const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d"),k=Math.max(w/i.width,h/i.height);x.drawImage(i,(w-i.width*k)/2,(h-i.height*k)/2,i.width*k,i.height*k);cb(c.toDataURL("image/jpeg",.72))};i.src=r.result};r.readAsDataURL(file)}
+function fmt(t){return esc(t).split("\n").map(l=>l.startsWith("&gt;")&&!l.startsWith("&gt;&gt;")?`<span class="gt">${l}</span>`:l).join("<br>").replace(/&gt;&gt;(\d+)/g,'<a href="#" data-q="$1">&gt;&gt;$1</a>')}
+const page=h=>{$("#app").innerHTML=h;window.scrollTo(0,0)};
+function hdr(){const c=S.cfg,u=me();document.title=c.name;
+ $("#top").innerHTML=`<div class="bar"><div class="bi"><a class="logo" href="#home">${c.logo?`<img src="${esc(c.logo)}" alt="${esc(c.name)}">`:esc(c.name)}</a><a class="lk" href="#snippets">Snippets</a><a class="lk" href="#forum-gen">Forum</a>${isMod()?`<a class="lk" href="#admin-reports">Admin</a>`:""}<span class="sp"></span><input id="gs" placeholder="Search snippets" aria-label="Search snippets"><a class="btn pri" href="#upload">New snippet</a>${u?`<a href="#profile-${esc(u.name)}" title="Your profile">${av(u.name,32)}</a><a class="lk" href="#" data-a="out">Log out</a>`:`<a class="btn" href="#login">Log in</a>`}</div></div>`;
+ $("#gs").onkeydown=e=>{if(e.key==="Enter"){Q=e.target.value;location.hash="#snippets";route()}}}
+function grid(l){return l.length?`<div class="grid">${l.map(s=>`<a class="card" href="#snippet-${s.id}">${s.banner?`<img src="${esc(s.banner)}" alt="">`:`<div class="phd">${esc(s.lang)}</div>`}<div class="m"><b>${s.pin?"📌 ":""}${esc(s.title)}</b><span class="small">${esc(s.lang)} by ${esc(s.by)} · ${s.copies} copies</span></div></a>`).join("")}</div>`:`<p class="mu">No snippets yet. <a href="#upload">Upload the first one.</a></p>`}
+function thList(l){return l.length?`<div class="tw"><table class="tl"><thead><tr><th>Topic</th><th class="n">Replies</th><th class="n hm">Views</th><th class="n">Activity</th></tr></thead><tbody>${l.map(t=>`<tr><td><a class="tt" href="#thread-${t.id}">${t.pin?"📌 ":""}${t.lock?"🔒 ":""}${esc(t.sub)}</a><div>${cat(t.b)} <span class="small">by ${esc(t.by)}</span></div></td><td class="n">${t.r.length}</td><td class="n hm">${t.v||0}</td><td class="n">${ago(t.bump)}</td></tr>`).join("")}</tbody></table></div>`:`<p class="mu">No topics yet.</p>`}
+function home(){const sn=[...S.snips].sort((a,b)=>b.t-a.t).slice(0,6),th=[...S.threads].sort((a,b)=>b.bump-a.bump).slice(0,8);
+ page(`<div class="box"><h1>${esc(S.cfg.name)}</h1><p class="mu" style="margin:0 0 12px">${esc(S.cfg.tag)}${S.users.length?"":" The first account you register becomes the admin."}</p><a class="btn pri" href="#upload">Share a snippet</a> <a class="btn" href="#snippets">Browse snippets</a></div>
+ <div class="cats">${BOARDS.map(b=>`<a href="#forum-${b[0]}"><span class="cat"><i style="background:${b[2]}"></i></span> <b>${b[1]}</b><div class="small">${S.threads.filter(t=>t.b===b[0]).length} topics</div></a>`).join("")}</div>
+ <h3 class="hd">Latest topics</h3>${thList(th)}<h3 class="hd">Latest snippets</h3>${grid(sn)}<p class="small" style="margin-top:16px">${S.snips.length} snippets · ${S.threads.length} topics · ${S.users.length} members</p>`)}
+function snippets(){page(`<h1>Snippets</h1><div class="box"><input id="q" placeholder="Search title or code" value="${esc(Q)}" style="width:62%"> <select id="lf" style="width:34%"><option value="">All languages</option>${LANGS.map(l=>`<option>${l}</option>`).join("")}</select></div><div id="gl"></div>`);
+ const f=()=>{const q=v("q").toLowerCase(),l=v("lf");Q=v("q");$("#gl").innerHTML=grid(S.snips.filter(s=>(!l||s.lang===l)&&(!q||(s.title+s.code).toLowerCase().includes(q))).sort((a,b)=>b.pin-a.pin||b.t-a.t))};
+ $("#q").oninput=f;$("#lf").onchange=f;f()}
+function snippet(id){const s=S.snips.find(x=>x.id==id);if(!s)return page(`<div class="box">Snippet not found.</div>`);const mod=isMod(),u=U(s.by);
+ page(`${s.banner?`<img class="ban" src="${esc(s.banner)}" alt="" style="margin-bottom:14px">`:""}<h1>${s.pin?"📌 ":""}${esc(s.title)}</h1><div class="pt"><a href="#profile-${esc(s.by)}">${av(s.by,28)}</a> <a href="#profile-${esc(s.by)}"><b>${esc(s.by)}</b></a> ${role(s.by)} ${rb(u)} <span class="mu">${dt(s.t)}</span></div>
+ <div class="bd" style="margin:12px 0">${fmt(s.desc)}</div><div class="cb"><div class="ch"><span>${esc(s.lang)}</span><button data-a="copy" data-i="${s.id}">Copy code</button></div><pre>${esc(s.code)}</pre></div>
+ <div class="ax"><a href="#" data-a="rep" data-i="snip:${s.id}">Report</a>${mod?`<a href="#" data-a="pinS" data-i="${s.id}">${s.pin?"Unpin":"Pin"}</a><a href="#" data-a="delS" data-i="${s.id}">Delete</a>`:""}</div>
+ <h3 class="hd">Comments (${s.c.length})</h3>${s.c.map(p=>`<div class="p"><a href="#profile-${esc(p.by)}">${av(p.by,44)}</a><div><div class="pt"><b>${esc(p.by)}</b> ${role(p.by)} <span class="mu">${dt(p.t)}</span></div><div class="bd">${fmt(p.x)}</div>${mod?`<div class="ax"><a href="#" data-a="delC" data-i="${s.id}:${p.id}">Delete</a></div>`:""}</div></div>`).join("")}
+ ${me()?`<label for="cx">Add a comment</label><textarea id="cx"></textarea><p><button class="pri" data-a="comment" data-i="${s.id}">Post comment</button></p>`:`<p><a href="#login">Log in</a> to comment.</p>`}`)}
+function upload(){if(!me())return page(`<div class="box">You need an account to upload. <a href="#login">Log in</a></div>`);pend="";
+ page(`<h1>New snippet</h1><div class="box"><label for="t">Title</label><input id="t" maxlength="80"><label for="l">Language</label><select id="l">${LANGS.map(l=>`<option>${l}</option>`).join("")}</select><label for="d">Description</label><textarea id="d" style="min-height:70px"></textarea><label for="c">Code</label><textarea id="c" style="min-height:220px"></textarea><label for="b">Banner image (optional)</label><input id="b" type="file" accept="image/*" data-c="sb"><p><button class="pri" data-a="pub">Publish snippet</button></p></div>`)}
+function forum(b){b=BOARDS.some(x=>x[0]===b)?b:"gen";const l=S.threads.filter(t=>t.b===b).sort((a,c)=>(c.pin||0)-(a.pin||0)||c.bump-a.bump);
+ page(`<h1>Forum</h1><div class="tabs">${BOARDS.map(x=>`<a href="#forum-${x[0]}"${x[0]===b?' class="on"':""}>${x[1]}</a>`).join("")}</div>
+ ${me()?`<details class="box"><summary class="btn pri">New topic</summary><label for="ts">Title</label><input id="ts" maxlength="100"><label for="tx">Body</label><textarea id="tx"></textarea><p><button class="pri" data-a="newT" data-i="${b}">Post topic</button></p></details>`:`<p class="mu"><a href="#login">Log in</a> to start a topic.</p>`}${thList(l)}`)}
+function post(p,t){const m=isMod(),u=U(p.by),l=p.l||[];
+ return `<div class="p" id="p${p.id}"><a href="#profile-${esc(p.by)}">${av(p.by,44)}</a><div><div class="pt"><a href="#profile-${esc(p.by)}"><b>${esc(p.by)}</b></a> ${role(p.by)} ${rb(u)} <span class="mu">${dt(p.t)}</span> <a class="mu" href="#" data-a="quote" data-i="${p.id}">#${p.id}</a></div><div class="bd">${fmt(p.x)}</div><div class="ax"><a href="#" data-a="like" data-i="${t.id}:${p.id}"${l.includes(S.me)?' class="on"':""}>♥ ${l.length||""}</a><a href="#" data-a="quote" data-i="${p.id}">Reply</a><a href="#" data-a="rep" data-i="thread:${t.id}">Report</a>${m?`<a href="#" data-a="delP" data-i="${t.id}:${p.id}">Delete</a>`:""}</div></div></div>`}
+function thread(id){const t=S.threads.find(x=>x.id==id);if(!t)return page(`<div class="box">Topic not found.</div>`);
+ page(`<div class="mu"><a href="#forum-${t.b}">← ${bd(t.b)[1]}</a></div><h1>${t.pin?"📌 ":""}${t.lock?"🔒 ":""}${esc(t.sub)}</h1><div>${cat(t.b)}${isMod()?` &nbsp; <a href="#" data-a="pinT" data-i="${t.id}">${t.pin?"Unpin":"Pin"}</a> · <a href="#" data-a="lockT" data-i="${t.id}">${t.lock?"Unlock":"Lock"}</a>`:""}</div>
+ ${post({id:t.id,by:t.by,x:t.x,t:t.t,l:t.l},t)}${t.r.map(p=>post(p,t)).join("")}
+ ${t.lock?`<p class="mu">This topic is closed.</p>`:me()?`<label for="rx">Reply</label><textarea id="rx"></textarea><p><button class="pri" data-a="reply" data-i="${t.id}">Post reply</button></p>`:`<p><a href="#login">Log in</a> to reply.</p>`}`)}
+function profile(n){const u=U(n);if(!u)return page(`<div class="box">Member not found.</div>`);const own=S.me===u.name,l=S.snips.filter(s=>s.by===u.name),pc=S.threads.filter(t=>t.by===u.name).length+S.threads.reduce((a,t)=>a+t.r.filter(r=>r.by===u.name).length,0);
+ page(`${u.banner?`<img class="ban" src="${esc(u.banner)}" alt="">`:`<div class="ban"></div>`}<div class="pf">${av(u.name,76)}<div><h1 style="margin:0 0 2px">${esc(u.name)} ${role(u.name)}</h1></div></div>
+ <div class="box"><div class="small">Joined ${dt(u.joined)}${u.discord?" · via Discord":""}${u.banned?" · banned":""} · ${l.length} snippets · ${pc} posts</div><p>${u.rbx?`<a class="btn" href="${rl(u.rbx)}" target="_blank" rel="noopener noreferrer">Roblox profile: ${esc(u.rbx.name||"ID "+u.rbx.id)}</a>`:`<span class="mu">No Roblox account linked.</span>`}</p><div class="bd">${fmt(u.bio||"No bio yet.")}</div>
+ ${own?`<label for="bio">Bio</label><textarea id="bio" style="min-height:70px">${esc(u.bio||"")}</textarea><label for="rbx">Roblox profile (link, user ID or username)</label><input id="rbx" value="${esc(u.rbx?(u.rbx.id?"https://www.roblox.com/users/"+u.rbx.id+"/profile":u.rbx.name):"")}" placeholder="https://www.roblox.com/users/123456/profile"><p class="small">Links are shown as typed and are not verified yet.</p><label for="pb">Profile banner</label><input id="pb" type="file" accept="image/*" data-c="pb"><p><button class="pri" data-a="bio">Save profile</button></p>`:""}</div><h3 class="hd">Snippets by ${esc(u.name)}</h3>${grid(l)}`)}
+function login(){page(`<h1>Log in</h1><div class="box"><button class="dc" data-a="dc">Continue with Discord</button><p class="small">${S.cfg.api?"You will be sent to the community Discord bot to sign in.":"Demo mode: no Discord bot is connected yet. An admin can connect one in Admin, Site settings."}</p></div>
+ <div class="box"><label for="un">Username</label><input id="un" maxlength="20" autocomplete="username"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"><p><button class="pri" data-a="in">Log in</button> <button data-a="reg">Create account</button></p><p class="small">Usernames use letters and numbers only.</p></div>`)}
+function admin(tab){if(!isMod())return page(`<div class="box">Moderators only.</div>`);const adm=me().role==="admin";tab=tab||"reports";let b="";
+ if(tab==="users")b=S.users.map(u=>`<div class="row"><b>${esc(u.name)}</b> <span class="mu">${u.role}${u.banned?" · banned":""}</span> ${u.name!==S.me&&u.role!=="admin"?`<a href="#" data-a="ban" data-i="${esc(u.name)}">${u.banned?"Unban":"Ban"}</a>${adm?` · <a href="#" data-a="role" data-i="${esc(u.name)}">${u.role==="mod"?"Remove mod":"Make mod"}</a>`:""}`:""}</div>`).join("");
+ else if(tab==="settings"&&adm){const c=S.cfg;b=`<div class="box"><label for="sn">Site name</label><input id="sn" value="${esc(c.name)}"><label for="st">Tagline</label><input id="st" value="${esc(c.tag)}"><label for="lg">Logo image (replaces the text logo)</label><input id="lg" type="file" accept="image/*" data-c="logo"> <a href="#" data-a="nologo">Use text logo</a><label for="ci">Discord application client ID</label><input id="ci" value="${esc(c.client)}"><label for="ap">Auth server URL (your Discord bot backend)</label><input id="ap" value="${esc(c.api)}" placeholder="https://auth.example.com"><p><button class="pri" data-a="cfg">Save settings</button></p></div>`}
+ else b=S.reports.length?S.reports.map(r=>{const[k,i]=r.ref.split(":"),o=k==="snip"?S.snips.find(x=>x.id==i):S.threads.find(x=>x.id==i);return `<div class="row">${k==="snip"?"Snippet":"Topic"}: <a href="#${k==="snip"?"snippet":"thread"}-${i}">${esc(o?(o.title||o.sub):"?")}</a> <span class="mu">reported by ${esc(r.by)}</span> · <a href="#" data-a="${k==="snip"?"delS":"delT"}" data-i="${i}">Delete content</a> · <a href="#" data-a="dis" data-i="${r.id}">Dismiss</a></div>`}).join(""):`<p class="mu">No open reports.</p>`;
+ page(`<h1>Admin panel</h1><div class="tabs"><a href="#admin-reports"${tab==="reports"?' class="on"':""}>Reports (${S.reports.length})</a><a href="#admin-users"${tab==="users"?' class="on"':""}>Users</a>${adm?`<a href="#admin-settings"${tab==="settings"?' class="on"':""}>Site settings</a>`:""}</div>${b}`)}
+function route(){const[a,...r]=(location.hash.slice(1)||"home").split("-"),x=r.join("-");hdr();
+ if(a==="thread"){const t=S.threads.find(y=>y.id==x);if(t){t.v=(t.v||0)+1;save()}}
+ ({home,snippets,snippet,upload,forum,thread,profile,login,admin}[a]||home)(x)}
+function gate(){const u=me();if(!u){toast("Log in first");return 0}if(u.banned){toast("This account is banned");return 0}return 1}
+async function enter(name,pw,reg,dc){name=clean(name);if(name.length<3)return toast("Pick a username of 3 or more letters or numbers");let u=U(name);
+ if(reg||dc){if(u&&!dc)return toast("That name is taken");if(!u){u={name,pw:dc?"":await sha(pw),role:S.users.length?"user":"admin",bio:"",banner:"",joined:Date.now(),discord:!!dc};S.users.push(u)}}
+ else if(!u||u.pw!==await sha(pw))return toast("Wrong username or password");
+ S.me=name;save();closeM();location.hash="#profile-"+name;route()}
+const A={
+ out(){S.me=null;save();location.hash="#home";route()},
+ yes(){closeM();ask.f&&ask.f()},no:closeM,
+ dc(){if(S.cfg.api){location.href=S.cfg.api.replace(/\/$/,"")+"/auth/discord";return}modal(`<h2>Discord login (demo)</h2><label for="dn">Your Discord username</label><input id="dn" maxlength="20"><p><button class="pri" data-a="dcgo">Continue</button> <button data-a="no">Cancel</button></p>`)},
+ dcgo(){enter(v("dn"),"",0,1)},
+ in(){enter(v("un"),v("pw"),0)},reg(){if(v("pw").length<6)return toast("Use a password of 6 or more characters");enter(v("un"),v("pw"),1)},
+ copy(i){const s=S.snips.find(x=>x.id==i);const done=()=>{s.copies++;save();toast("Copied to clipboard")};
+  function fb(){const t=document.createElement("textarea");t.value=s.code;document.body.appendChild(t);t.select();try{document.execCommand("copy");done()}catch(e){toast("Select the code and copy it manually")}t.remove()}
+  if(navigator.clipboard)navigator.clipboard.writeText(s.code).then(done,fb);else fb()},
+ pub(){if(!gate())return;const t=v("t"),c=$("#c").value;if(!t||!c.trim())return toast("A title and code are required");
+  S.snips.push({id:S.n++,title:t,lang:v("l"),desc:v("d"),code:c,banner:pend,by:S.me,t:Date.now(),copies:0,pin:0,c:[]});pend="";save();location.hash="#snippet-"+(S.n-1)},
+ comment(i){if(!gate())return;const x=v("cx");if(!x)return;S.snips.find(s=>s.id==i).c.push({id:S.n++,by:S.me,x,t:Date.now()});save();snippet(i)},
+ newT(b){if(!gate())return;const s=v("ts"),x=v("tx");if(!s||!x)return toast("A title and body are required");S.threads.push({id:S.n++,b,sub:s,x,by:S.me,t:Date.now(),bump:Date.now(),r:[],pin:0,lock:0,v:0,l:[]});save();location.hash="#thread-"+(S.n-1)},
+ reply(i){if(!gate())return;const x=v("rx"),t=S.threads.find(y=>y.id==i);if(!x)return;t.r.push({id:S.n++,by:S.me,x,t:Date.now(),l:[]});t.bump=Date.now();save();thread(i)},
+ like(i){if(!gate())return;const[t,p]=fin(i),th=S.threads.find(x=>x.id==t),o=t===p?th:th.r.find(r=>r.id==p);o.l=o.l||[];const k=o.l.indexOf(S.me);if(k<0)o.l.push(S.me);else o.l.splice(k,1);save();const y=window.scrollY;thread(t);window.scrollTo(0,y)},
+ quote(i){const r=$("#rx");if(r){r.value+=">>"+i+"\n";r.focus()}else toast("Log in to reply")},
+ bio(){if(!gate())return;const u=me();u.bio=v("bio");u.rbx=rbx(v("rbx"));save();toast("Profile saved");profile(S.me)},
+ rep(i){if(!gate())return;if(!S.reports.some(r=>r.ref===i&&r.by===S.me))S.reports.push({id:S.n++,ref:i,by:S.me});save();toast("Reported to the moderators")},
+ dis(i){S.reports=S.reports.filter(r=>r.id!=i);save();admin("reports")},
+ pinS(i){const s=S.snips.find(x=>x.id==i);s.pin=s.pin?0:1;save();snippet(i)},
+ delS(i){ask("Delete this snippet?",()=>{S.snips=S.snips.filter(s=>s.id!=i);S.reports=S.reports.filter(r=>r.ref!=="snip:"+i);save();location.hash="#snippets";route()})},
+ delT(i){ask("Delete this topic?",()=>{S.threads=S.threads.filter(t=>t.id!=i);S.reports=S.reports.filter(r=>r.ref!=="thread:"+i);save();location.hash="#forum-gen";route()})},
+ delC(i){const[s,c]=fin(i),o=S.snips.find(x=>x.id==s);o.c=o.c.filter(p=>p.id!=c);save();snippet(s)},
+ delP(i){const[t,p]=fin(i);if(t===p)return A.delT(t);const th=S.threads.find(x=>x.id==t);th.r=th.r.filter(r=>r.id!=p);save();thread(t)},
+ pinT(i){const t=S.threads.find(x=>x.id==i);t.pin=t.pin?0:1;save();thread(i)},lockT(i){const t=S.threads.find(x=>x.id==i);t.lock=t.lock?0:1;save();thread(i)},
+ ban(n){const u=U(n);u.banned=!u.banned;save();admin("users")},role(n){const u=U(n);u.role=u.role==="mod"?"user":"mod";save();admin("users")},
+ nologo(){S.cfg.logo="";save();hdr();toast("Text logo restored")},
+ cfg(){const c=S.cfg;c.name=v("sn")||c.name;c.tag=v("st");c.client=v("ci");c.api=v("ap");save();hdr();toast("Settings saved")}};
+document.addEventListener("click",e=>{const q=e.target.closest("[data-q]");if(q){e.preventDefault();const p=$("#p"+q.dataset.q);if(p){p.scrollIntoView({block:"center"});p.classList.add("flash");setTimeout(()=>p.classList.remove("flash"),1500)}return}
+ const t=e.target.closest("[data-a]");if(!t)return;e.preventDefault();(A[t.dataset.a]||(()=>{}))(t.dataset.i)});
+document.addEventListener("change",e=>{const t=e.target,f=t.files&&t.files[0],c=t.dataset.c;if(!f||!c)return;
+ if(c==="sb")img(f,640,360,d=>{pend=d;toast("Banner attached")});
+ if(c==="pb")img(f,1050,250,d=>{me().banner=d;save();profile(S.me)});
+ if(c==="logo"){if(f.size>300000)return toast("Logo must be under 300 KB");const r=new FileReader();r.onload=()=>{S.cfg.logo=r.result;save();hdr();toast("Logo updated")};r.readAsDataURL(f)}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+window.addEventListener("hashchange",route);load();route();
+})();
+</script></body></html>
